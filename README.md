@@ -1,4 +1,4 @@
-# Stop-scrolling  别刷了
+# Stop-scrolling  别刷了浏览器插件版
 一个专治无意识竖屏的浏览器插件。
 
 当你又准备打开容易沉迷的网站时，Stop-scrolling（别刷了）会跳出来问你：  
